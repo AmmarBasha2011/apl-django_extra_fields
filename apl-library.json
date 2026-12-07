@@ -1,0 +1,20 @@
+{
+  "name": "django_extra_fields",
+  "package": "django-extra-fields",
+  "version": "1.0.0",
+  "title": "مكتبة django_extra_fields — مكتبة drf_extra_fields للغة APL للغة APL",
+  "description": "مكتبة drf_extra_fields للغة APL. كلمات عربية للغة APL تلف حزمة drf_extra_fields.",
+  "entry": "django_extra_fields_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-extra-fields"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_extra_fields"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_extra_fields"
+}
